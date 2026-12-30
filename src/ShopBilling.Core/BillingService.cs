@@ -28,7 +28,6 @@ public class BillingService
     public decimal GetTotal(decimal subtotal, decimal discount)
     {
         decimal taxable = subtotal - discount;
-
         decimal gst = taxable * 0.18m;
 
         return taxable + gst;
